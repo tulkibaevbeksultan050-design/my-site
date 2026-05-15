@@ -1,0 +1,126 @@
+﻿body {
+    background-color: #121212;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+/* Slider */
+.slider-container {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    height: 100%;
+}
+
+    .slide.active {
+        display: block;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* Masonry */
+.masonry-grid {
+    column-count: 3;
+    column-gap: 15px;
+    padding: 20px;
+}
+
+.item {
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .item:hover {
+        transform: scale(1.02);
+    }
+
+    .item img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+/* Accordion */
+.accordion-container {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 15px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    margin-top: 5px;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s;
+    background: #222;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    margin-top: 50px;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* Scroll Button */
+#scrollTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
